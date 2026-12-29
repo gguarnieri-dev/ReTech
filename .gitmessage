@@ -1,5 +1,5 @@
-  tipo(scope): breve descrizione della modifica
 
+  # tipo(scope): breve descrizione della modifica
   # --- GUIDA CONVENTIONAL COMMITS ---
   # feat:     nuova funzionalità (aumenta MINOR su main)
   # fix:      correzione di un bug (aumenta PATCH su main)
