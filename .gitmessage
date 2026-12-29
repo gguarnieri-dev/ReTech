@@ -1,0 +1,30 @@
+Definisce lo standard per scrivere messaggi di commit leggibili dalle
+persone e interpretabili dagli strumenti automatici (changelog e
+Semantic Versioning).
+
+Struttura:
+<tipo>[ambito opzionale][!]: <descrizione breve>
+
+[corpo opzionale: spiega cosa cambia e perché]
+
+[footer opzionali: riferimenti a issue o breaking changes]
+
+Tipi principali:
+- feat:     nuova funzionalità (incrementa MINOR)
+- fix:      correzione di un bug (incrementa PATCH)
+- docs:     modifiche solo alla documentazione
+- style:    formattazione senza cambi di logica (spazi, indentazione)
+- refactor: ristrutturazione del codice senza fix o nuove feature
+- perf:     ottimizzazione delle prestazioni
+- test:     aggiunta o aggiornamento di test
+- build:    modifiche al sistema di build o alle dipendenze
+- ci:       modifiche a pipeline e configurazioni CI/CD
+- chore:    manutenzione generica che non tocca src o test
+- revert:   annullamento di un commit precedente
+
+Regole chiave:
+- Prima riga sotto i 72 caratteri, in minuscolo, senza punto finale.
+- Usa il modo imperativo (es. "aggiungi", "correggi", "rimuovi").
+- Segnala modifiche non retrocompatibili (incrementa MAJOR) aggiungendo
+  "!" dopo tipo/ambito (es. feat(api)!:) oppure inserendo nel footer
+  "BREAKING CHANGE: <descrizione dell'impatto>".
