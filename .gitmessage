@@ -1,23 +1,23 @@
 
-  # tipo(scope): breve descrizione della modifica
-  # --- GUIDA CONVENTIONAL COMMITS ---
-  # feat:     nuova funzionalità (aumenta MINOR su main)
-  # fix:      correzione di un bug (aumenta PATCH su main)
-  # docs:     solo documentazione (README, Javadoc, RAD)
-  # style:    formattazione, spazi, CSS senza cambio di logica
-  # refactor: riorganizzazione codice senza nuove feature o bugfix
-  # test:     aggiunta o modifica di test (JUnit, ecc.)
-  # chore:    configurazione (pom.xml, .gitignore, GitHub Actions)
-  # build:    modifiche al sistema di build o alle dipendenze
-  # revert:   annullamento di un commit precedente
-  # perf:     ottimizzazione delle prestazioni
-  # test:     aggiunta o aggiornamento di test
-  #
-  # Regole chiave:
-  # - Prima riga sotto i 72 caratteri, in minuscolo, senza punto finale.
-  # - Usa il modo imperativo (es. "aggiungi", "correggi", "rimuovi").
-  # - Segnala modifiche non retrocompatibili (incrementa MAJOR) aggiungendo
-  #  "!" dopo tipo/ambito (es. feat(api)!:) oppure inserendo nel footer
-  #  "BREAKING CHANGE: <descrizione dell'impatto>
-  #
-  # Esempio: feat(catalogo): aggiunta servlet inserimento prodotto
+# tipo(scope): breve descrizione della modifica
+# --- GUIDA CONVENTIONAL COMMITS ---
+# feat:     nuova funzionalità (aumenta MINOR su main)
+# fix:      correzione di un bug (aumenta PATCH su main)
+# docs:     solo documentazione (README, Javadoc, RAD)
+# style:    formattazione, spazi, CSS senza cambio di logica
+# refactor: riorganizzazione codice senza nuove feature o bugfix
+# test:     aggiunta o modifica di test (JUnit, ecc.)
+# chore:    configurazione (pom.xml, .gitignore, GitHub Actions)
+# build:    modifiche al sistema di build o alle dipendenze
+# revert:   annullamento di un commit precedente
+# perf:     ottimizzazione delle prestazioni
+# test:     aggiunta o aggiornamento di test
+#
+# Regole chiave:
+# - Prima riga sotto i 72 caratteri, in minuscolo, senza punto finale.
+# - Usa il modo imperativo (es. "aggiungi", "correggi", "rimuovi").
+# - Segnala modifiche non retrocompatibili (incrementa MAJOR) aggiungendo
+#  "!" dopo tipo/ambito (es. feat(api)!:) oppure inserendo nel footer
+#  "BREAKING CHANGE: <descrizione dell'impatto>
+#
+# Esempio: feat(catalogo): aggiunta servlet inserimento prodotto
